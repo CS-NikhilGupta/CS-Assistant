@@ -1,0 +1,8 @@
+
+> server@1.0.0 start
+> node index.js
+
+[dotenv@17.2.3] injecting env (2) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+Database synced
+Dummy data seeded successfully.
+Server running on port 5000
